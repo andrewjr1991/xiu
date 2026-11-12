@@ -513,3 +513,7 @@ Implementation and integrated verification are in progress. This entry describes
 ## 0.5.0–0.7.0 — 2026-08-05 to 2026-08-06
 
 - Established the initial autonomous terminal task loop, tools, plans, sessions, checkpoints, Provider adapters, MCP, Skills, and multi-agent foundations.
+# 0.20.14 release preparation — 2026-11-12
+
+- Pin undici to 7.30.1 and resolve MCP's zod dependency to 4.6.7 to address the production dependency audit failures. Synchronize the desktop lockfile's local CLI dependency metadata.
+
